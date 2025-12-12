@@ -15,7 +15,7 @@ MySQL
 JWT for authentication
 Postman for testing endpoints
 
-## Project Structure
+## Project Structure -
 
 .env
 .gitignore
@@ -58,11 +58,10 @@ usuarios.go
 seguranca/
 seguranca.go
 
-## HOW TO RUN
+## HOW TO RUN -
 
 1. Clone the repository:
 
-```bash
 git clone https://github.com/PauloNovoadev/social-network-api-golang.git
 cd social-network-api-golang
 
@@ -77,7 +76,7 @@ go mod tidy
 go run main.go
 
 
-API Endpoints (Requests)
+## API Endpoints (Requests)
 
 This API has 3 main routes:
 
@@ -135,6 +134,6 @@ API_PORTA=5000
 SECRET_KEY=your_secret_jwt_key
 
 
-LICENSE:
+## LICENSE:
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
