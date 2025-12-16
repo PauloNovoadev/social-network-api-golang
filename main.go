@@ -11,7 +11,7 @@ import (
 
 
 func main() {
-	fmt.Println("Elis")
+	fmt.Println("Runing!")
 
 	config.Carregar()
 
